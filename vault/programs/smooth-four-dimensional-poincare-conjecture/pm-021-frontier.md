@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Smooth four-dimensional Poi
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/smooth-four-dimensional-poincare-conjecture/#step-pm-021-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/smooth-four-dimensional-poincare-conjecture/pm-021-formalize|Formalize Smooth four-dimensional Poincare conjecture in Lean 4]]
+
+### Unlocks
+
+- [[programs/smooth-four-dimensional-poincare-conjecture/frt_8fd4127c8efb|Push the frontier: Smooth four-dimensional Poincare conjecture]]
 
 <!-- agihome:end -->
 

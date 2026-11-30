@@ -6,7 +6,7 @@ title: "Formalize Smooth four-dimensional Poincare conjecture in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/smooth-four-dimensional-poincare-conjecture/#step-pm-021-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Smooth 
 ### Unlocks
 
 - [[programs/smooth-four-dimensional-poincare-conjecture/pm-021-frontier|Map barriers, subcases & attack frontier for Smooth four-dimensional Poincare conjecture]]
+- [[programs/smooth-four-dimensional-poincare-conjecture/frt_8fd4127c8efb|Push the frontier: Smooth four-dimensional Poincare conjecture]]
 
 <!-- agihome:end -->
 

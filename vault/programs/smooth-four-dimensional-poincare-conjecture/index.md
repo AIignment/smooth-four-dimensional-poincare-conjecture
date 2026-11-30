@@ -27,6 +27,8 @@ Determine whether every smooth closed 4-manifold homotopy equivalent to the stan
 
 - [[programs/smooth-four-dimensional-poincare-conjecture/pm-021-formalize|Formalize Smooth four-dimensional Poincare conjecture in Lean 4]] `verified` · w20
 - [[programs/smooth-four-dimensional-poincare-conjecture/pm-021-frontier|Map barriers, subcases & attack frontier for Smooth four-dimensional Poincare conjecture]] `verified` · w30
+- [[programs/smooth-four-dimensional-poincare-conjecture/frt_8fd4127c8efb|Push the frontier: Smooth four-dimensional Poincare conjecture]] `verified` · w60
+- [[programs/smooth-four-dimensional-poincare-conjecture/task_65acff2b0fd1f84b|Check precisely how four-dimensional Schoenflies follows from smooth Poincaré]] `verified` · w10
 
 <!-- agihome:end -->
 
