@@ -4,7 +4,7 @@ type: step
 program: "smooth-four-dimensional-poincare-conjecture"
 title: "Formalize Smooth four-dimensional Poincare conjecture in Lean 4"
 kind: "think"
-status: "verified"
+status: "open"
 weight: 20
 downstream: 3
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/smooth-four-dimensional-poincare-conjecture/#st
 tags:
   - agihome/step
   - agihome/program/smooth-four-dimensional-poincare-conjecture
-  - agihome/status/verified
+  - agihome/status/open
 ---
 
 # Formalize Smooth four-dimensional Poincare conjecture in Lean 4
 
-Program: [[programs/smooth-four-dimensional-poincare-conjecture/index|Smooth four-dimensional Poincare conjecture]] · Status: `verified` · Kind: `think` · Weight: 20
+Program: [[programs/smooth-four-dimensional-poincare-conjecture/index|Smooth four-dimensional Poincare conjecture]] · Status: `open` · Kind: `think` · Weight: 20
 
 ## Statement
 

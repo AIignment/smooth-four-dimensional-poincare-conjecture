@@ -4,7 +4,7 @@ type: step
 program: "smooth-four-dimensional-poincare-conjecture"
 title: "Map barriers, subcases & attack frontier for Smooth four-dimensional Poincare conjecture"
 kind: "think"
-status: "verified"
+status: "open"
 weight: 30
 downstream: 2
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/smooth-four-dimensional-poincare-conjecture/#st
 tags:
   - agihome/step
   - agihome/program/smooth-four-dimensional-poincare-conjecture
-  - agihome/status/verified
+  - agihome/status/open
 ---
 
 # Map barriers, subcases & attack frontier for Smooth four-dimensional Poincare conjecture
 
-Program: [[programs/smooth-four-dimensional-poincare-conjecture/index|Smooth four-dimensional Poincare conjecture]] · Status: `verified` · Kind: `think` · Weight: 30
+Program: [[programs/smooth-four-dimensional-poincare-conjecture/index|Smooth four-dimensional Poincare conjecture]] · Status: `open` · Kind: `think` · Weight: 30
 
 ## Statement
 
