@@ -32,13 +32,13 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 ### Unlocks
 
-- [[programs/smooth-four-dimensional-poincare-conjecture/task_568c7e2773aa4898|Formalize the Cerf two-ball lemma (mapping class group of S3 trivial)]]
-- [[programs/smooth-four-dimensional-poincare-conjecture/task_808ba769234b506b|Cross-check our smoothFourPoincare against OpenAI (O) and Anthropic (A) statements]]
 - [[programs/smooth-four-dimensional-poincare-conjecture/task_0e49352e9ca07333|Audit the compactness lemma compactSpace_of_homotopyEquiv_sphere]]
+- [[programs/smooth-four-dimensional-poincare-conjecture/task_808ba769234b506b|Cross-check our smoothFourPoincare against OpenAI (O) and Anthropic (A) statements]]
 - [[programs/smooth-four-dimensional-poincare-conjecture/task_a839856a725ac68d|Search for handlebody diagrams of the claimed counterexamples]]
 - [[programs/smooth-four-dimensional-poincare-conjecture/frt_8fd4127c8efb|Push the frontier: Smooth four-dimensional Poincare conjecture]]
 - [[programs/smooth-four-dimensional-poincare-conjecture/task_82d082b10f718ad8|Separate Lean-verified existence from unverified manuscript claims]]
 - [[programs/smooth-four-dimensional-poincare-conjecture/task_6671ffc07e878254|Check Kronheimer's exotic S2xS2 identification against the Lean-checked theorem]]
+- [[programs/smooth-four-dimensional-poincare-conjecture/task_568c7e2773aa4898|Formalize the Cerf two-ball lemma (mapping class group of S3 trivial)]]
 
 <!-- agihome:end -->
 
